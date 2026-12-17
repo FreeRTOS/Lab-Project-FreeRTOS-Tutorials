@@ -1,4 +1,7 @@
 # Getting-Started-With-FreeRTOS
+
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See [SECURITY.md](SECURITY.md) for more information, and evaluate the code carefully before using it in production.
+
 This repository contains a collection of tutorials designed to help users to get
 started with the FreeRTOS Kernel.
 
